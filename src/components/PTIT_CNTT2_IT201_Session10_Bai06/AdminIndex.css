@@ -1,0 +1,12 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    background-color: rgb(191, 193, 195);
+}
+
+.content {
+    display: flex;
+    flex: 1;
+    margin: 10px;
+}

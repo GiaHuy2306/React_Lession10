@@ -1,0 +1,19 @@
+.color-box-container {
+    margin: 20px;
+    text-align: center;
+}
+
+.color-box {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+.color-label {
+    margin: 20px auto;
+}

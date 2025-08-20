@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 83vh;
+    width: 100%;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    flex: 1;
+}
+
+.cart {
+    background: white;
+    border: 1px solid #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
